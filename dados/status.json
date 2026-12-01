@@ -24,16 +24,14 @@
    "paginas_lidas": 2
   },
   {
-   "avisos": [
-    "leilão 483: sem página de impressão (revejo em 7 dias)"
-   ],
+   "avisos": [],
    "dominio": "www.depaulaonline.com.br",
    "erro": "",
    "leiloes_com_veiculos": 5,
    "lotes": 7,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 16
+   "paginas_lidas": 5
   },
   {
    "avisos": [],
@@ -43,19 +41,17 @@
    "lotes": 1,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 24
+   "paginas_lidas": 1
   },
   {
-   "avisos": [
-    "leilão 259: sem página de impressão (revejo em 7 dias)"
-   ],
+   "avisos": [],
    "dominio": "www.rodrigocostaleiloeiro.com.br",
    "erro": "",
    "leiloes_com_veiculos": 3,
    "lotes": 3,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 10
+   "paginas_lidas": 3
   },
   {
    "avisos": [],
@@ -65,7 +61,7 @@
    "lotes": 1,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 11
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
@@ -75,12 +71,12 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 44
+   "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-01T01:08:33-03:00",
+ "gerado_em": "2026-12-01T04:54:15-03:00",
  "ok": true,
- "pedidos_aos_sites": 117,
+ "pedidos_aos_sites": 20,
  "problemas": [],
  "total_leiloes": 13,
  "total_lotes": 168
