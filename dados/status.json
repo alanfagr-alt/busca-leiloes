@@ -21,17 +21,19 @@
    "lotes": 46,
    "nome": "Edgar de Carvalho Leiloeiro",
    "ok": true,
-   "paginas_lidas": 3
+   "paginas_lidas": 2
   },
   {
-   "avisos": [],
+   "avisos": [
+    "leilão 483: sem página de impressão (revejo em 7 dias)"
+   ],
    "dominio": "www.depaulaonline.com.br",
    "erro": "",
    "leiloes_com_veiculos": 5,
    "lotes": 7,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 5
+   "paginas_lidas": 16
   },
   {
    "avisos": [],
@@ -41,11 +43,11 @@
    "lotes": 1,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 3
+   "paginas_lidas": 24
   },
   {
    "avisos": [
-    "leilão 160: sem página de impressão (revejo em 7 dias)"
+    "leilão 259: sem página de impressão (revejo em 7 dias)"
    ],
    "dominio": "www.rodrigocostaleiloeiro.com.br",
    "erro": "",
@@ -53,7 +55,7 @@
    "lotes": 3,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 6
+   "paginas_lidas": 10
   },
   {
    "avisos": [],
@@ -63,7 +65,7 @@
    "lotes": 1,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 11
   },
   {
    "avisos": [],
@@ -73,12 +75,12 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 0
+   "paginas_lidas": 44
   }
  ],
- "gerado_em": "2026-11-30T19:20:26-03:00",
+ "gerado_em": "2026-12-01T01:08:33-03:00",
  "ok": true,
- "pedidos_aos_sites": 39,
+ "pedidos_aos_sites": 117,
  "problemas": [],
  "total_leiloes": 13,
  "total_lotes": 168
