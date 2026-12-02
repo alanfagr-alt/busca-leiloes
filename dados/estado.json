@@ -25,7 +25,7 @@
    "situacao": "sem_impressao"
   },
   "www.consorciorioparkingcarioca.com/69": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-04T10:00:00-03:00",
    "iniciais": {
     "2026-12-04|1": 9567.58,
@@ -115,7 +115,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/455": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-11T12:30:00-03:00",
    "iniciais": {
     "2026-12-11|1": 7500.0
@@ -187,7 +187,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/470": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-15T16:00:00-03:00",
    "iniciais": {
     "2026-12-04|1": 19282.0
@@ -228,7 +228,7 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/473": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-16T14:00:00-03:00",
    "iniciais": {
     "2026-12-04|1": 22000.0
@@ -261,7 +261,7 @@
    "situacao": "veiculos"
   },
   "www.depaulaonline.com.br/474": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-15T16:10:00-03:00",
    "iniciais": {
     "2026-12-04|1": 120137.0,
@@ -312,7 +312,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/480": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-15T11:00:00-03:00",
    "iniciais": {
     "2026-12-10|63": 36000.0
@@ -438,7 +438,7 @@
    "situacao": "sem_veiculos"
   },
   "www.edgarcarvalholeiloeiro.com.br/690": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-03T11:00:00-03:00",
    "iniciais": {
     "2026-12-03|10": 1800.0,
@@ -492,7 +492,7 @@
    "situacao": "veiculos"
   },
   "www.edgarcarvalholeiloeiro.com.br/691": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-03T10:10:00-03:00",
    "iniciais": {
     "2026-12-03|1": 2000.0,
@@ -1094,7 +1094,7 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/327": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-17T12:50:00-03:00",
    "iniciais": {
     "2026-12-15|319": 122621.25
@@ -1179,7 +1179,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/208": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-03T13:03:00-03:00",
    "iniciais": {
     "2026-12-03|1": 8412.5
@@ -1258,7 +1258,7 @@
    "situacao": "sem_impressao"
   },
   "www.rodrigocostaleiloeiro.com.br/265": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-03T13:03:00-03:00",
    "iniciais": {
     "2026-12-03|1": 14827.0
@@ -1321,10 +1321,10 @@
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/270": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-09T13:03:00-03:00",
    "iniciais": {
-    "2026-12-02|1": 8000.0
+    "2026-12-02|1": 1000.0
    },
    "meta": {
     "datas": [
@@ -1482,7 +1482,7 @@
    "situacao": "veiculos"
   },
   "www.rymerleiloes.com.br/258": {
-   "checado": "2026-12-02T11:37:51-03:00",
+   "checado": "2026-12-02T13:59:59-03:00",
    "fim": "2026-12-16T12:00:00-03:00",
    "iniciais": {
     "2026-12-14|1": 48763.5
