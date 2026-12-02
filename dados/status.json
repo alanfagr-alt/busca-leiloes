@@ -1,6 +1,6 @@
 {
  "com_fipe": 143,
- "consultas_fipe": 0,
+ "consultas_fipe": 158,
  "fipe_limitada": false,
  "fontes": [
   {
@@ -31,7 +31,7 @@
    "lotes": 7,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 7
+   "paginas_lidas": 5
   },
   {
    "avisos": [],
@@ -41,7 +41,7 @@
    "lotes": 1,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 6
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
@@ -61,7 +61,7 @@
    "lotes": 1,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 8
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
@@ -71,12 +71,12 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 5
+   "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-02T03:47:36-03:00",
+ "gerado_em": "2026-12-02T08:57:42-03:00",
  "ok": true,
- "pedidos_aos_sites": 40,
+ "pedidos_aos_sites": 20,
  "problemas": [],
  "total_leiloes": 13,
  "total_lotes": 168
