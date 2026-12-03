@@ -1,6 +1,6 @@
 {
- "com_fipe": 146,
- "consultas_fipe": 4,
+ "com_fipe": 98,
+ "consultas_fipe": 0,
  "fipe_limitada": false,
  "fontes": [
   {
@@ -17,11 +17,11 @@
    "avisos": [],
    "dominio": "www.edgarcarvalholeiloeiro.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 3,
-   "lotes": 50,
+   "leiloes_com_veiculos": 1,
+   "lotes": 4,
    "nome": "Edgar de Carvalho Leiloeiro",
    "ok": true,
-   "paginas_lidas": 3
+   "paginas_lidas": 4
   },
   {
    "avisos": [],
@@ -31,7 +31,7 @@
    "lotes": 7,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 10
+   "paginas_lidas": 5
   },
   {
    "avisos": [],
@@ -41,14 +41,14 @@
    "lotes": 1,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 7
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
    "dominio": "www.rodrigocostaleiloeiro.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 3,
-   "lotes": 3,
+   "leiloes_com_veiculos": 1,
+   "lotes": 1,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
    "paginas_lidas": 3
@@ -61,7 +61,7 @@
    "lotes": 2,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 5
+   "paginas_lidas": 2
   },
   {
    "avisos": [],
@@ -71,13 +71,13 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 5
+   "paginas_lidas": 1
   }
  ],
- "gerado_em": "2026-12-03T08:16:40-03:00",
+ "gerado_em": "2026-12-03T13:02:33-03:00",
  "ok": true,
- "pedidos_aos_sites": 44,
+ "pedidos_aos_sites": 24,
  "problemas": [],
- "total_leiloes": 15,
- "total_lotes": 173
+ "total_leiloes": 11,
+ "total_lotes": 125
 }
