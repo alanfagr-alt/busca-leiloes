@@ -41,7 +41,7 @@
    "lotes": 1,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
@@ -54,9 +54,7 @@
    "paginas_lidas": 1
   },
   {
-   "avisos": [
-    "leilão 300: sem página de impressão (revejo em 7 dias)"
-   ],
+   "avisos": [],
    "dominio": "www.rymerleiloes.com.br",
    "erro": "",
    "leiloes_com_veiculos": 2,
@@ -73,12 +71,12 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 1
+   "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-03T16:02:50-03:00",
+ "gerado_em": "2026-12-03T18:09:42-03:00",
  "ok": true,
- "pedidos_aos_sites": 21,
+ "pedidos_aos_sites": 18,
  "problemas": [],
  "total_leiloes": 11,
  "total_lotes": 125
