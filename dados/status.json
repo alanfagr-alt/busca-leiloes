@@ -21,7 +21,7 @@
    "lotes": 4,
    "nome": "Edgar de Carvalho Leiloeiro",
    "ok": true,
-   "paginas_lidas": 4
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
@@ -41,7 +41,7 @@
    "lotes": 1,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 1
+   "paginas_lidas": 2
   },
   {
    "avisos": [],
@@ -51,10 +51,12 @@
    "lotes": 1,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 3
+   "paginas_lidas": 1
   },
   {
-   "avisos": [],
+   "avisos": [
+    "leilão 300: sem página de impressão (revejo em 7 dias)"
+   ],
    "dominio": "www.rymerleiloes.com.br",
    "erro": "",
    "leiloes_com_veiculos": 2,
@@ -74,9 +76,9 @@
    "paginas_lidas": 1
   }
  ],
- "gerado_em": "2026-12-03T13:02:33-03:00",
+ "gerado_em": "2026-12-03T16:02:50-03:00",
  "ok": true,
- "pedidos_aos_sites": 24,
+ "pedidos_aos_sites": 21,
  "problemas": [],
  "total_leiloes": 11,
  "total_lotes": 125
