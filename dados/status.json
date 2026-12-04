@@ -1,12 +1,10 @@
 {
- "com_fipe": 9,
- "consultas_fipe": 0,
+ "com_fipe": 10,
+ "consultas_fipe": 2,
  "fipe_limitada": false,
  "fontes": [
   {
-   "avisos": [
-    "leilão 69: sem página de impressão (revejo em 7 dias)"
-   ],
+   "avisos": [],
    "dominio": "www.consorciorioparkingcarioca.com",
    "erro": "",
    "leiloes_com_veiculos": 0,
@@ -29,11 +27,11 @@
    "avisos": [],
    "dominio": "www.depaulaonline.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 5,
-   "lotes": 7,
+   "leiloes_com_veiculos": 6,
+   "lotes": 8,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 5
+   "paginas_lidas": 7
   },
   {
    "avisos": [],
@@ -73,15 +71,13 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 0
+   "paginas_lidas": 1
   }
  ],
- "gerado_em": "2026-12-04T14:52:46-03:00",
- "ok": false,
- "pedidos_aos_sites": 18,
- "problemas": [
-  "o total de veículos caiu de 124 para 11"
- ],
- "total_leiloes": 9,
- "total_lotes": 11
+ "gerado_em": "2026-12-04T18:36:24-03:00",
+ "ok": true,
+ "pedidos_aos_sites": 21,
+ "problemas": [],
+ "total_leiloes": 10,
+ "total_lotes": 12
 }

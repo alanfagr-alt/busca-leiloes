@@ -37,7 +37,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/455": {
-   "checado": "2026-12-04T14:52:46-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "fim": "2026-12-11T12:30:00-03:00",
    "iniciais": {
     "2026-12-11|1": 7500.0
@@ -109,10 +109,11 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/470": {
-   "checado": "2026-12-04T14:52:46-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "fim": "2026-12-15T16:00:00-03:00",
    "iniciais": {
-    "2026-12-04|1": 19282.0
+    "2026-12-04|1": 19282.0,
+    "2026-12-15|1": 9641.0
    },
    "meta": {
     "datas": [
@@ -150,10 +151,11 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/473": {
-   "checado": "2026-12-04T14:52:46-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "fim": "2026-12-16T14:00:00-03:00",
    "iniciais": {
-    "2026-12-04|1": 11000.0
+    "2026-12-04|1": 11000.0,
+    "2026-12-16|1": 11000.0
    },
    "meta": {
     "datas": [
@@ -183,12 +185,15 @@
    "situacao": "veiculos"
   },
   "www.depaulaonline.com.br/474": {
-   "checado": "2026-12-04T14:52:46-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "fim": "2026-12-15T16:10:00-03:00",
    "iniciais": {
     "2026-12-04|1": 120137.0,
     "2026-12-04|2": 110251.0,
-    "2026-12-04|3": 14292.0
+    "2026-12-04|3": 14292.0,
+    "2026-12-15|1": 60068.5,
+    "2026-12-15|2": 55125.5,
+    "2026-12-15|3": 7146.0
    },
    "meta": {
     "datas": [
@@ -234,7 +239,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/480": {
-   "checado": "2026-12-04T14:52:46-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "fim": "2026-12-15T11:00:00-03:00",
    "iniciais": {
     "2026-12-10|63": 36000.0
@@ -323,6 +328,38 @@
    "checado": "2026-12-02T03:47:36-03:00",
    "situacao": "sem_veiculos"
   },
+  "www.depaulaonline.com.br/492": {
+   "checado": "2026-12-04T18:36:24-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.depaulaonline.com.br/493": {
+   "checado": "2026-12-04T18:36:24-03:00",
+   "fim": "2027-02-26T15:00:00-03:00",
+   "iniciais": {
+    "2027-02-15|1": 37424.0
+   },
+   "meta": {
+    "datas": [
+     [
+      "15/02/2027",
+      "15",
+      "00"
+     ],
+     [
+      "26/02/2027",
+      "15",
+      "00"
+     ]
+    ],
+    "docs": [],
+    "natureza": "Judicial",
+    "retirada": "",
+    "trecho": "Modalidade: Online 1º leilão Encerramento: 15/02/2027 a partir das 15:00 2º leilão Encerramento: 26/02/2027 a partir das 15:00 NOTA: O veículo está sendo vendido no estado em que se encontra, sem garantia de funcionamento e sem documentos. Será expedida a Carta de Arrematação pelo Juízo e Nota de Arrematação pelo Leiloeiro. A baixa de todos os gravames e a nova documentação junto ao DETRAN correspondente serão, obrigatoriamente, de responsabilidade do arrematante, o qual deverá requerer em juízo o que for exigido pelos órgãos competentes para que seja transferida a propriedade do bem. Cadastre-se Auditório Virtual Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados 1 VEÍCULO AUTOMOTOR MERCEDESBENZ, mod. SPRINTER 310 D, Furgão 2.5 Diesel, ANO 1999, COR BRANCA Localização: Paraíba do Sul / RJ Valor 1º leilão: R$ 37.424,00 Valor 2º leilão: R$ 18.712,00 0 Lance Efetuar lance Mais detalhes <% alert.title %> <% alert.time %> × <% alert.message %> Visitas: 15 Precisa de ajuda? Entre em contato conosco. Receba novidades por e-mail Cadastre seu e-mail abaixo e receba gratuitamente conteúdos exclusivos e todas as novidades do site com prioridade! Inscrever-se De Paula Leilões Copyright 2026 - depaulaonline.com.br Luiz Tenorio De Paula - Matrícula Nº 19 Daniele De Lima De Paula - Matrícula Nº 131 Institucional Quem Somos Perguntas frequentes Fale Conosco Marketplace Leilões Venda Direta Imóveis Veículos Nossas Políticas e Termos Política de Privacidade Fale conosco Rua da Assembleia, n° 93 Gr.1.103/4, Centro Rio de Janeiro, RJ, Cep. 20.011-001 (21) 99954-2464 (21) 2524-0545/6 [email protected] Site seguro Este site é 100% seguro, suas compras e seus dados são protegidos por criptografia e outras camadas de segurança.",
+    "visita": ""
+   },
+   "meta_em": "2026-12-04T18:36:24-03:00",
+   "situacao": "veiculos"
+  },
   "www.edgarcarvalholeiloeiro.com.br/664": {
    "fim": "2026-11-05T10:10:00-03:00",
    "situacao": "encerrado"
@@ -368,7 +405,7 @@
    "situacao": "encerrado"
   },
   "www.edgarcarvalholeiloeiro.com.br/692": {
-   "checado": "2026-11-27T15:49:38-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "situacao": "sem_veiculos"
   },
   "www.edgarcarvalholeiloeiro.com.br/696": {
@@ -552,7 +589,7 @@
    "situacao": "sem_impressao"
   },
   "www.leiloesja.com.br/242": {
-   "checado": "2026-11-27T15:49:38-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/243": {
@@ -934,7 +971,7 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/327": {
-   "checado": "2026-12-04T14:52:46-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "fim": "2026-12-17T12:50:00-03:00",
    "iniciais": {
     "2026-12-15|319": 122621.25
@@ -1075,7 +1112,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/270": {
-   "checado": "2026-12-04T14:52:46-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "fim": "2026-12-09T13:03:00-03:00",
    "iniciais": {},
    "meta": {
@@ -1234,7 +1271,7 @@
    "situacao": "veiculos"
   },
   "www.rymerleiloes.com.br/258": {
-   "checado": "2026-12-04T14:52:46-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "fim": "2026-12-16T12:00:00-03:00",
    "iniciais": {
     "2026-12-14|1": 48763.5
@@ -1570,7 +1607,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/309": {
-   "checado": "2026-12-04T14:52:46-03:00",
+   "checado": "2026-12-04T18:36:24-03:00",
    "fim": "2026-12-11T13:30:00-03:00",
    "iniciais": {
     "2026-12-11|1": 12000.0
