@@ -1,24 +1,26 @@
 {
- "com_fipe": 98,
+ "com_fipe": 9,
  "consultas_fipe": 0,
  "fipe_limitada": false,
  "fontes": [
   {
-   "avisos": [],
+   "avisos": [
+    "leilão 69: sem página de impressão (revejo em 7 dias)"
+   ],
    "dominio": "www.consorciorioparkingcarioca.com",
    "erro": "",
-   "leiloes_com_veiculos": 1,
-   "lotes": 109,
+   "leiloes_com_veiculos": 0,
+   "lotes": 0,
    "nome": "Consórcio Rio Parking Carioca",
    "ok": true,
-   "paginas_lidas": 1
+   "paginas_lidas": 0
   },
   {
    "avisos": [],
    "dominio": "www.edgarcarvalholeiloeiro.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 1,
-   "lotes": 4,
+   "leiloes_com_veiculos": 0,
+   "lotes": 0,
    "nome": "Edgar de Carvalho Leiloeiro",
    "ok": true,
    "paginas_lidas": 1
@@ -51,7 +53,7 @@
    "lotes": 1,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 3
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
@@ -61,7 +63,7 @@
    "lotes": 2,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 4
+   "paginas_lidas": 2
   },
   {
    "avisos": [],
@@ -74,10 +76,12 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-04T07:48:07-03:00",
- "ok": true,
- "pedidos_aos_sites": 29,
- "problemas": [],
- "total_leiloes": 11,
- "total_lotes": 124
+ "gerado_em": "2026-12-04T14:52:46-03:00",
+ "ok": false,
+ "pedidos_aos_sites": 18,
+ "problemas": [
+  "o total de veículos caiu de 124 para 11"
+ ],
+ "total_leiloes": 9,
+ "total_lotes": 11
 }
