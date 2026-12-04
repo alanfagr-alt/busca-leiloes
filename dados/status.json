@@ -8,7 +8,7 @@
    "dominio": "www.consorciorioparkingcarioca.com",
    "erro": "",
    "leiloes_com_veiculos": 1,
-   "lotes": 110,
+   "lotes": 109,
    "nome": "Consórcio Rio Parking Carioca",
    "ok": true,
    "paginas_lidas": 1
@@ -51,7 +51,7 @@
    "lotes": 1,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 1
+   "paginas_lidas": 3
   },
   {
    "avisos": [],
@@ -61,7 +61,7 @@
    "lotes": 2,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 4
   },
   {
    "avisos": [],
@@ -74,10 +74,10 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-03T18:09:42-03:00",
+ "gerado_em": "2026-12-04T07:48:07-03:00",
  "ok": true,
- "pedidos_aos_sites": 18,
+ "pedidos_aos_sites": 29,
  "problemas": [],
  "total_leiloes": 11,
- "total_lotes": 125
+ "total_lotes": 124
 }
