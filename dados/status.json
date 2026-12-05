@@ -51,7 +51,7 @@
    "lotes": 1,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 3
   },
   {
    "avisos": [],
@@ -61,7 +61,7 @@
    "lotes": 2,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 5
+   "paginas_lidas": 2
   },
   {
    "avisos": [],
@@ -74,9 +74,9 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-04T21:09:29-03:00",
+ "gerado_em": "2026-12-05T00:01:46-03:00",
  "ok": false,
- "pedidos_aos_sites": 22,
+ "pedidos_aos_sites": 20,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia"
  ],
