@@ -37,7 +37,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/455": {
-   "checado": "2026-12-09T03:05:21-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "fim": "2026-12-11T12:30:00-03:00",
    "iniciais": {
     "2026-12-11|1": 7500.0
@@ -109,7 +109,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/470": {
-   "checado": "2026-12-09T03:05:21-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "fim": "2026-12-15T16:00:00-03:00",
    "iniciais": {
     "2026-12-15|1": 9641.0
@@ -150,7 +150,7 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/473": {
-   "checado": "2026-12-09T03:05:21-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "fim": "2026-12-16T14:00:00-03:00",
    "iniciais": {
     "2026-12-16|1": 11000.0
@@ -183,7 +183,7 @@
    "situacao": "veiculos"
   },
   "www.depaulaonline.com.br/474": {
-   "checado": "2026-12-09T03:05:21-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "fim": "2026-12-15T16:10:00-03:00",
    "iniciais": {
     "2026-12-15|1": 60068.5,
@@ -234,7 +234,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/480": {
-   "checado": "2026-12-09T03:05:21-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "fim": "2026-12-15T11:00:00-03:00",
    "iniciais": {
     "2026-12-10|63": 36000.0
@@ -304,7 +304,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/487": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/488": {
@@ -320,7 +320,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/491": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/492": {
@@ -328,7 +328,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/493": {
-   "checado": "2026-12-09T03:05:21-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "fim": "2027-02-26T15:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 37424.0
@@ -409,6 +409,10 @@
   },
   "www.edgarcarvalholeiloeiro.com.br/697": {
    "checado": "2026-12-03T13:02:33-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.edgarcarvalholeiloeiro.com.br/702": {
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/10": {
@@ -508,7 +512,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/198": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/20": {
@@ -544,7 +548,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/218": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/220": {
@@ -592,7 +596,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/244": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/245": {
@@ -628,7 +632,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/656": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/657": {
@@ -641,6 +645,10 @@
   },
   "www.leiloesja.com.br/659": {
    "checado": "2026-12-08T18:17:40-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.leiloesja.com.br/660": {
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/76": {
@@ -894,7 +902,7 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1217": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1218": {
@@ -938,11 +946,11 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1228": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1229": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1230": {
@@ -950,11 +958,11 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1231": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1232": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/159": {
@@ -981,8 +989,24 @@
    "checado": "2026-12-07T19:43:50-03:00",
    "situacao": "sem_veiculos"
   },
+  "www.portellaleiloes.com.br/3182": {
+   "checado": "2026-12-09T20:59:42-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.portellaleiloes.com.br/3183": {
+   "checado": "2026-12-09T20:59:42-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.portellaleiloes.com.br/3184": {
+   "checado": "2026-12-09T20:59:42-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.portellaleiloes.com.br/3185": {
+   "checado": "2026-12-09T20:59:42-03:00",
+   "situacao": "sem_veiculos"
+  },
   "www.portellaleiloes.com.br/327": {
-   "checado": "2026-12-09T03:05:21-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "fim": "2026-12-17T12:50:00-03:00",
    "iniciais": {
     "2026-12-15|319": 122621.25
@@ -1127,49 +1151,8 @@
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/270": {
-   "checado": "2026-12-09T03:05:21-03:00",
-   "fim": "2026-12-09T13:03:00-03:00",
-   "iniciais": {},
-   "meta": {
-    "datas": [
-     [
-      "02/12/2026",
-      "13",
-      "00"
-     ],
-     [
-      "02/12/2026",
-      "13",
-      "03"
-     ],
-     [
-      "09/12/2026",
-      "13",
-      "00"
-     ],
-     [
-      "09/12/2026",
-      "13",
-      "03"
-     ]
-    ],
-    "docs": [
-     {
-      "rotulo": "Edital",
-      "url": "https://static.suporteleiloes.com.br/rodrigocostaleiloeirocombr/leiloes/561/documentos/sl-doc-561-6ae6ae4373af4-6ae6ae43740fb.pdf"
-     },
-     {
-      "rotulo": "CRLV INTERNET",
-      "url": "https://static.suporteleiloes.com.br/rodrigocostaleiloeirocombr/leiloes/561/documentos/sl-doc-561-6ae6ae41d9a20-6ae6ae41da2f9.pdf"
-     }
-    ],
-    "natureza": "Judicial",
-    "retirada": "",
-    "trecho": "Modalidade: Online 1º leilão Abertura: 02/12/2026 a partir das 13:00 Encerramento: 02/12/2026 a partir das 13:03 2º leilão Abertura: 09/12/2026 a partir das 13:00 Encerramento: 09/12/2026 a partir das 13:03 Os interessados em oferecer lances deverão com antecedência de 24 horas do leilão, realizar o cadastro pessoal na plataforma (www.rodrigocostaleiloeiro.com.br), anexando os documentos exigidos no contrato de participação (disponível no site), ficando sujeito à aprovação e habilitação. Edital CRLV INTERNET Auditório Virtual 1 VEÍCULO I/J2 1.4 2013 Automóvel I/JAC J2 1.4, ano 2013, placa KXS5B41, cor cinza. Avaliação: R$ 8.000,00 Incremento: R$ 200,00 Valor Inicial: R$ 1.000,00 1 Lance MOUSER Rio de Janeiro-RJ R$ 1.000,00 Lance Atual Efetuar lance Mais detalhes <% alert.title %> <% alert.time %> × <% alert.message %> Visitas: 146 Participe do nosso grupo no WhatsApp! Receba novidades por e-mail Cadastre seu e-mail abaixo e receba gratuitamente conteúdos exclusivos e todas as novidades do site com prioridade! Inscrever-se Rodrigo Costa Leiloeiro Copyright 2026 - rodrigocostaleiloeiro.com.br Institucional Quem Somos Perguntas frequentes Fale Conosco Indique-nos Marketplace Leilões Venda Direta Imóveis Veículos Nossas Políticas e Termos Termos e Condições de Uso Política de Privacidade Política de Cookies Política de Exclusão de Dados Fale conosco Avenida das Américas, 4200, Bloco 01, Sala 305, Letra 391 Centro Empresarial Barra Shopping, Barra da Tijuca Rio de Janeiro - RJ - CEP: 22640-907 (21) 3400-6237 (21) 3226-6778 leiloeiro@rodrigocostaleiloeiro.com.br Site seguro Este site é 100% seguro, suas compras e seus dados são protegidos por criptografia e outras camadas de segurança.",
-    "visita": ""
-   },
-   "meta_em": "2026-12-07T19:43:50-03:00",
-   "situacao": "veiculos"
+   "checado": "2026-12-09T20:59:42-03:00",
+   "situacao": "sem_impressao"
   },
   "www.rodrigocostaleiloeiro.com.br/271": {
    "checado": "2026-12-05T00:01:46-03:00",
@@ -1240,11 +1223,11 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/252": {
-   "checado": "2026-11-23T22:10:11-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/253": {
-   "checado": "2026-11-23T22:10:11-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/255": {
@@ -1290,7 +1273,7 @@
    "situacao": "veiculos"
   },
   "www.rymerleiloes.com.br/258": {
-   "checado": "2026-12-09T03:05:21-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "fim": "2026-12-16T12:00:00-03:00",
    "iniciais": {
     "2026-12-14|1": 48763.5
@@ -1526,11 +1509,11 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/278": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/279": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/280": {
@@ -1538,7 +1521,7 @@
    "situacao": "sem_impressao"
   },
   "www.rymerleiloes.com.br/281": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/282": {
@@ -1546,11 +1529,11 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/283": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/284": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/285": {
@@ -1614,7 +1597,7 @@
    "situacao": "sem_impressao"
   },
   "www.rymerleiloes.com.br/301": {
-   "checado": "2026-12-02T03:47:36-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/302": {
@@ -1625,8 +1608,58 @@
    "checado": "2026-12-07T19:43:50-03:00",
    "situacao": "sem_veiculos"
   },
+  "www.rymerleiloes.com.br/305": {
+   "checado": "2026-12-09T20:59:42-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.rymerleiloes.com.br/306": {
+   "checado": "2026-12-09T20:59:42-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.rymerleiloes.com.br/307": {
+   "checado": "2026-12-09T20:59:42-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.rymerleiloes.com.br/308": {
+   "checado": "2026-12-09T20:59:42-03:00",
+   "fim": "2027-01-28T12:00:00-03:00",
+   "iniciais": {
+    "2027-01-25|1": 81491.0
+   },
+   "meta": {
+    "datas": [
+     [
+      "25/01/2027",
+      "12",
+      "00"
+     ],
+     [
+      "28/01/2027",
+      "12",
+      "00"
+     ],
+     [
+      "25/01/2027",
+      "12",
+      "00"
+     ],
+     [
+      "28/01/2027",
+      "12",
+      "00"
+     ]
+    ],
+    "docs": [],
+    "natureza": "",
+    "retirada": "",
+    "trecho": "Modalidade: Online Ir para Lote? Ir Este leilão está em pregão! Acesse o auditório virtual Auditório Virtual Acompanhe em tempo real Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados Auditório Virtual Acompanhe em tempo real 1 BMW 320I 3B11 2012/2013 Modelo: BMW 320I 3B11 Cor: Azul Placa: KYZ6523 Combustível: Gasolina Trata-se de um veículo automotor, BMW 320I 3B11, ano 2012/2013. Localização do bem: Estrada dos Bandeirantes, nº 15501, Bl 3, Aptº 302, Rio de Janeiro – RJ. Processo: Vara: 2ª VARA CÍVEL REGIONAL DE MADUREIRA Autor: THANAN MAIA RODRIGUES DE OLIVEIRA Primeiro Leilão: 25/01/2027 12h00 Lance inicial: R$ 81.491,00 Segundo Leilão: 28/01/2027 12h00 Lance inicial: R$ 40.745,50 Economize até - 50% 0 Lances Mais detalhes 1 <% alert.title %> <% alert.time %> × <% alert.message %> Receba novidades por E-mail Inscrever Rymer Leilões Fale Conosco Atendimento - Segunda à Sexta (horário comercial) (21) 3900-4757 (21) 98796-9822 [email protected] [email protected] Av. Erasmo Braga, 227 - Sala 1004 - Centro – CEP 20020-000 - RJ Política de Privacidade Política de Segurança © 2023 Todos os direitos reservados. Leilões Agenda Dúvidas Frequentes Leiloeiro devidamente matriculado para atuar nos estados do Rio de Janeiro e São Paulo.",
+    "visita": ""
+   },
+   "meta_em": "2026-12-09T20:59:42-03:00",
+   "situacao": "veiculos"
+  },
   "www.rymerleiloes.com.br/309": {
-   "checado": "2026-12-09T03:05:21-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "fim": "2026-12-11T13:30:00-03:00",
    "iniciais": {
     "2026-12-11|1": 12000.0
@@ -1660,8 +1693,12 @@
     "trecho": "Modalidade: Online e Presencial Ir para Lote? Ir Este leilão está em pregão! Acesse o auditório virtual Auditório Virtual Acompanhe em tempo real Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados Auditório Virtual Acompanhe em tempo real 1 Fiat Uno Mille Way Economy 2013 Modelo: Fiat Uno Mille Way Economy Cor: Branca Placa: LRA6794 Combustível: Álcool/Gasolina Trata-se de um veículo automotor, Fiat Uno Mille Way Economy, ano 2013. Processo: Vara: 1ª VARA CÍVEL DA COMARCA DE ANGRA DOS REIS Autor: M P ALVES LABORATORIO DE ANALISES CLINICAS ME Primeiro Leilão: 11/12/2026 13h00 Lance inicial: R$ 12.000,00 Segundo Leilão: 11/12/2026 13h30 Lance inicial: R$ 6.000,00 Economize até - 50% 0 Lances Mais detalhes 1 <% alert.title %> <% alert.time %> × <% alert.message %> Receba novidades por E-mail Inscrever Rymer Leilões Fale Conosco Atendimento - Segunda à Sexta (horário comercial) (21) 3900-4757 (21) 98796-9822 [email protected] [email protected] Av. Erasmo Braga, 227 - Sala 1004 - Centro – CEP 20020-000 - RJ Política de Privacidade Política de Segurança © 2023 Todos os direitos reservados. Leilões Agenda Dúvidas Frequentes Leiloeiro devidamente matriculado para atuar nos estados do Rio de Janeiro e São Paulo.",
     "visita": ""
    },
-   "meta_em": "2026-12-06T14:46:09-03:00",
+   "meta_em": "2026-12-09T20:59:42-03:00",
    "situacao": "veiculos"
+  },
+  "www.rymerleiloes.com.br/335": {
+   "checado": "2026-12-09T20:59:42-03:00",
+   "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/37": {
    "checado": "2026-12-08T02:46:48-03:00",
@@ -1692,7 +1729,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/62": {
-   "checado": "2026-11-23T22:10:11-03:00",
+   "checado": "2026-12-09T20:59:42-03:00",
    "situacao": "sem_veiculos"
   }
  }
