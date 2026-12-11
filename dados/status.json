@@ -1,6 +1,6 @@
 {
- "com_fipe": 10,
- "consultas_fipe": 0,
+ "com_fipe": 13,
+ "consultas_fipe": 8,
  "fipe_limitada": false,
  "fontes": [
   {
@@ -17,21 +17,23 @@
    "avisos": [],
    "dominio": "www.edgarcarvalholeiloeiro.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 0,
-   "lotes": 0,
+   "leiloes_com_veiculos": 1,
+   "lotes": 2,
    "nome": "Edgar de Carvalho Leiloeiro",
    "ok": true,
-   "paginas_lidas": 0
+   "paginas_lidas": 1
   },
   {
-   "avisos": [],
+   "avisos": [
+    "leilão 490: sem página de impressão (revejo em 7 dias)"
+   ],
    "dominio": "www.depaulaonline.com.br",
    "erro": "",
    "leiloes_com_veiculos": 6,
    "lotes": 8,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 6
+   "paginas_lidas": 10
   },
   {
    "avisos": [],
@@ -41,7 +43,7 @@
    "lotes": 1,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 1
+   "paginas_lidas": 3
   },
   {
    "avisos": [],
@@ -51,17 +53,17 @@
    "lotes": 0,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 0
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
    "dominio": "www.rymerleiloes.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 3,
-   "lotes": 3,
+   "leiloes_com_veiculos": 4,
+   "lotes": 4,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 3
+   "paginas_lidas": 8
   },
   {
    "avisos": [],
@@ -71,15 +73,15 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 0
+   "paginas_lidas": 7
   }
  ],
- "gerado_em": "2026-12-10T06:56:02-03:00",
+ "gerado_em": "2026-12-10T23:30:54-03:00",
  "ok": false,
- "pedidos_aos_sites": 17,
+ "pedidos_aos_sites": 47,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia"
  ],
- "total_leiloes": 10,
- "total_lotes": 12
+ "total_leiloes": 12,
+ "total_lotes": 15
 }
