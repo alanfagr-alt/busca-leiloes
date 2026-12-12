@@ -31,7 +31,7 @@
    "lotes": 7,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 6
+   "paginas_lidas": 5
   },
   {
    "avisos": [],
@@ -51,7 +51,7 @@
    "lotes": 0,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 0
   },
   {
    "avisos": [],
@@ -74,9 +74,9 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-12T03:43:43-03:00",
+ "gerado_em": "2026-12-12T05:56:37-03:00",
  "ok": false,
- "pedidos_aos_sites": 20,
+ "pedidos_aos_sites": 17,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia"
  ],
