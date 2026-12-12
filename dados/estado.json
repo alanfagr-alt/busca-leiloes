@@ -37,32 +37,8 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/455": {
-   "checado": "2026-12-11T08:06:55-03:00",
-   "fim": "2026-12-11T12:30:00-03:00",
-   "iniciais": {
-    "2026-12-11|1": 7500.0
-   },
-   "meta": {
-    "datas": [
-     [
-      "11/12/2026",
-      "12",
-      "30"
-     ]
-    ],
-    "docs": [
-     {
-      "rotulo": "Edital",
-      "url": "https://static.suporteleiloes.com.br/depaulaonlinecombr/leiloes/455/documentos/sl-doc-455-6afb46c60b1f2-6afb46c60bca0.pdf"
-     }
-    ],
-    "natureza": "Judicial",
-    "retirada": "",
-    "trecho": "Modalidade: Online Data única Encerramento: 11/12/2026 a partir das 12:30 NOTA: Os veículos estão sendo vendidos no estado, sem garantia de funcionamento e sem documentos. Será expedida a Carta de Arrematação pelo Juízo e Nota de Arrematação pelo Leiloeiro. A baixa de todos os gravames e a nova documentação junto ao Detran correspondente, será, obrigatoriamente, de responsabilidade do arrematante, o qual deverá requerer em juízo o que for exigido pelos órgãos competentes para que seja transferida a propriedade do bem. Cadastre-se Edital Auditório Virtual Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados 1 MOTOCICLETA MARCA/MODELO YAMAHA NEO 125 Valor Inicial: R$ 7.500,00 0 Lance Efetuar lance Mais detalhes <% alert.title %> <% alert.time %> × <% alert.message %> Visitas: 15460 Precisa de ajuda? Entre em contato conosco. Receba novidades por e-mail Cadastre seu e-mail abaixo e receba gratuitamente conteúdos exclusivos e todas as novidades do site com prioridade! Inscrever-se De Paula Leilões Copyright 2026 - depaulaonline.com.br Luiz Tenorio De Paula - Matrícula Nº 19 Daniele De Lima De Paula - Matrícula Nº 131 Institucional Quem Somos Perguntas frequentes Fale Conosco Marketplace Leilões Venda Direta Imóveis Veículos Nossas Políticas e Termos Política de Privacidade Fale conosco Rua da Assembleia, n° 93 Gr.1.103/4, Centro Rio de Janeiro, RJ, Cep. 20.011-001 (21) 99954-2464 (21) 2524-0545/6 [email protected] Site seguro Este site é 100% seguro, suas compras e seus dados são protegidos por criptografia e outras camadas de segurança.",
-    "visita": ""
-   },
-   "meta_em": "2026-12-10T23:30:54-03:00",
-   "situacao": "veiculos"
+   "checado": "2026-12-11T23:22:01-03:00",
+   "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/456": {
    "checado": "2026-11-16T19:59:50-03:00",
@@ -109,7 +85,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/470": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2026-12-15T16:00:00-03:00",
    "iniciais": {
     "2026-12-15|1": 9641.0
@@ -150,7 +126,7 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/473": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2026-12-16T14:00:00-03:00",
    "iniciais": {
     "2026-12-16|1": 11000.0
@@ -183,7 +159,7 @@
    "situacao": "veiculos"
   },
   "www.depaulaonline.com.br/474": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2026-12-15T16:10:00-03:00",
    "iniciais": {
     "2026-12-15|1": 12013.7,
@@ -238,7 +214,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/480": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2026-12-15T11:00:00-03:00",
    "iniciais": {},
    "meta": {
@@ -326,11 +302,11 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/492": {
-   "checado": "2026-12-04T18:36:24-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/493": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2027-02-26T15:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 37424.0
@@ -356,6 +332,10 @@
    },
    "meta_em": "2026-12-10T23:30:54-03:00",
    "situacao": "veiculos"
+  },
+  "www.depaulaonline.com.br/494": {
+   "checado": "2026-12-11T23:22:01-03:00",
+   "situacao": "sem_veiculos"
   },
   "www.edgarcarvalholeiloeiro.com.br/664": {
    "fim": "2026-11-05T10:10:00-03:00",
@@ -410,11 +390,13 @@
    "situacao": "encerrado"
   },
   "www.edgarcarvalholeiloeiro.com.br/697": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2026-12-18T15:00:00-03:00",
    "iniciais": {
     "2026-12-11|2": 70000.0,
-    "2026-12-11|9": 80000.0
+    "2026-12-11|9": 80000.0,
+    "2026-12-18|2": 35000.0,
+    "2026-12-18|9": 64000.0
    },
    "meta": {
     "datas": [
@@ -1047,7 +1029,7 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/327": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2026-12-17T12:50:00-03:00",
    "iniciais": {
     "2026-12-15|319": 122621.25
@@ -1073,10 +1055,10 @@
     ],
     "natureza": "Judicial",
     "retirada": "",
-    "trecho": "Modalidade: Online 1º leilão 15/12/2026 - 12:50 2º leilão 17/12/2026 - 12:50 Cadastre-se Edital Auditório Virtual Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados 319 Veículo Mitsubishi Eclipse Cross HPE-S Sport 1.5 Localização: Veículo Mitsubishi Eclipse Cross HPE-S Sport 1.5, . Rio de Janeiro / RJ Valor 1º leilão: R$ 122.621,25 15/12/2026 - 12:50 Valor 2º leilão: R$ 122.621,25 17/12/2026 - 12:50 0 Lance Efetuar lance Mais detalhes <% alert.title %> <% alert.time %> × <% alert.message %> Visitas: 154 Precisa de ajuda? Entre em contato conosco. Portella Leilões Copyright 2023 - portellaleiloes.com.br Fale conosco Horário de Atendimento: Segunda à Quinta-feira das 09h00 às 17h00 Sexta Feira - Home Office (Atendimento por WhatsApp de 09h00 às 17h00) (21) 2533-7248 (21) 98299-4515 leiloes@portellaleiloes.com.br Av. Nilo Peçanha, nº 12 - Gr. 810, Castelo - Rio de Janeiro/RJ Mídias Sociais Leiloeiros Rodrigo Lopes Portella Fabíola Porto Portella Site seguro Este site é 100% seguro, suas compras e seus dados são protegidos por criptografia e outras camadas de segurança.",
+    "trecho": "Modalidade: Online 1º leilão 15/12/2026 - 12:50 2º leilão 17/12/2026 - 12:50 Cadastre-se Edital Auditório Virtual Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados 319 Veículo Mitsubishi Eclipse Cross HPE-S Sport 1.5 Localização: Veículo Mitsubishi Eclipse Cross HPE-S Sport 1.5, . Rio de Janeiro / RJ Valor 1º leilão: R$ 122.621,25 15/12/2026 - 12:50 Valor 2º leilão: R$ 122.621,25 17/12/2026 - 12:50 0 Lance Efetuar lance Mais detalhes <% alert.title %> <% alert.time %> × <% alert.message %> Visitas: 177 Precisa de ajuda? Entre em contato conosco. Portella Leilões Copyright 2023 - portellaleiloes.com.br Fale conosco Horário de Atendimento: Segunda à Quinta-feira das 09h00 às 17h00 Sexta Feira - Home Office (Atendimento por WhatsApp de 09h00 às 17h00) (21) 2533-7248 (21) 98299-4515 leiloes@portellaleiloes.com.br Av. Nilo Peçanha, nº 12 - Gr. 810, Castelo - Rio de Janeiro/RJ Mídias Sociais Leiloeiros Rodrigo Lopes Portella Fabíola Porto Portella Site seguro Este site é 100% seguro, suas compras e seus dados são protegidos por criptografia e outras camadas de segurança.",
     "visita": ""
    },
-   "meta_em": "2026-12-08T18:17:40-03:00",
+   "meta_em": "2026-12-11T23:22:01-03:00",
    "situacao": "veiculos"
   },
   "www.portellaleiloes.com.br/329": {
@@ -1208,7 +1190,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/274": {
-   "checado": "2026-12-04T21:09:29-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/275": {
@@ -1237,6 +1219,10 @@
   },
   "www.rodrigocostaleiloeiro.com.br/572": {
    "checado": "2026-12-08T18:17:40-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.rodrigocostaleiloeiro.com.br/573": {
+   "checado": "2026-12-11T23:22:01-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/149": {
@@ -1314,7 +1300,7 @@
    "situacao": "veiculos"
   },
   "www.rymerleiloes.com.br/258": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2026-12-16T12:00:00-03:00",
    "iniciais": {
     "2026-12-14|1": 48763.5
@@ -1598,15 +1584,15 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/291": {
-   "checado": "2026-12-04T21:09:29-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/292": {
-   "checado": "2026-12-04T21:09:29-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/293": {
-   "checado": "2026-12-04T21:09:29-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/294": {
@@ -1666,7 +1652,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/308": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2027-01-28T12:00:00-03:00",
    "iniciais": {
     "2027-01-25|1": 81491.0
@@ -1750,7 +1736,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/337": {
-   "checado": "2026-12-11T08:06:55-03:00",
+   "checado": "2026-12-11T23:22:01-03:00",
    "fim": "2027-02-18T12:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 9207.0

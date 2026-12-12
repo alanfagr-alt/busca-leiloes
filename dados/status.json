@@ -1,5 +1,5 @@
 {
- "com_fipe": 13,
+ "com_fipe": 12,
  "consultas_fipe": 0,
  "fipe_limitada": false,
  "fontes": [
@@ -24,14 +24,16 @@
    "paginas_lidas": 1
   },
   {
-   "avisos": [],
+   "avisos": [
+    "leilão 455: sem página de impressão (revejo em 7 dias)"
+   ],
    "dominio": "www.depaulaonline.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 6,
-   "lotes": 8,
+   "leiloes_com_veiculos": 5,
+   "lotes": 7,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 6
+   "paginas_lidas": 7
   },
   {
    "avisos": [],
@@ -57,8 +59,8 @@
    "avisos": [],
    "dominio": "www.rymerleiloes.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 4,
-   "lotes": 4,
+   "leiloes_com_veiculos": 3,
+   "lotes": 3,
    "nome": "Rymer Leilões",
    "ok": true,
    "paginas_lidas": 6
@@ -74,12 +76,12 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-11T08:06:55-03:00",
+ "gerado_em": "2026-12-11T23:22:01-03:00",
  "ok": false,
- "pedidos_aos_sites": 23,
+ "pedidos_aos_sites": 26,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia"
  ],
- "total_leiloes": 12,
- "total_lotes": 15
+ "total_leiloes": 10,
+ "total_lotes": 13
 }
