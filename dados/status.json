@@ -27,11 +27,11 @@
    "avisos": [],
    "dominio": "www.depaulaonline.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 5,
-   "lotes": 7,
+   "leiloes_com_veiculos": 4,
+   "lotes": 6,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 8
+   "paginas_lidas": 5
   },
   {
    "avisos": [],
@@ -41,19 +41,17 @@
    "lotes": 1,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 24
+   "paginas_lidas": 1
   },
   {
-   "avisos": [
-    "leilão 193: sem página de impressão (revejo em 7 dias)"
-   ],
+   "avisos": [],
    "dominio": "www.rodrigocostaleiloeiro.com.br",
    "erro": "",
    "leiloes_com_veiculos": 0,
    "lotes": 0,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 6
+   "paginas_lidas": 0
   },
   {
    "avisos": [],
@@ -63,7 +61,7 @@
    "lotes": 3,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 13
+   "paginas_lidas": 3
   },
   {
    "avisos": [],
@@ -73,15 +71,15 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 38
+   "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-15T03:30:03-03:00",
+ "gerado_em": "2026-12-15T07:58:07-03:00",
  "ok": false,
- "pedidos_aos_sites": 99,
+ "pedidos_aos_sites": 17,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia"
  ],
- "total_leiloes": 10,
- "total_lotes": 13
+ "total_leiloes": 9,
+ "total_lotes": 12
 }

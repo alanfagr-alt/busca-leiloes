@@ -85,7 +85,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/470": {
-   "checado": "2026-12-15T03:30:03-03:00",
+   "checado": "2026-12-15T07:58:07-03:00",
    "fim": "2026-12-15T16:00:00-03:00",
    "iniciais": {
     "2026-12-15|1": 9641.0
@@ -126,7 +126,7 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/473": {
-   "checado": "2026-12-15T03:30:03-03:00",
+   "checado": "2026-12-15T07:58:07-03:00",
    "fim": "2026-12-16T14:00:00-03:00",
    "iniciais": {
     "2026-12-16|1": 11000.0
@@ -159,7 +159,7 @@
    "situacao": "veiculos"
   },
   "www.depaulaonline.com.br/474": {
-   "checado": "2026-12-15T03:30:03-03:00",
+   "checado": "2026-12-15T07:58:07-03:00",
    "fim": "2026-12-15T16:10:00-03:00",
    "iniciais": {
     "2026-12-15|1": 12013.7,
@@ -214,48 +214,8 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/480": {
-   "checado": "2026-12-15T03:30:03-03:00",
-   "fim": "2026-12-15T11:00:00-03:00",
-   "iniciais": {},
-   "meta": {
-    "datas": [
-     [
-      "01/12/2026",
-      "11",
-      "00"
-     ],
-     [
-      "10/12/2026",
-      "11",
-      "00"
-     ],
-     [
-      "15/12/2026",
-      "11",
-      "00"
-     ]
-    ],
-    "docs": [
-     {
-      "rotulo": "Edital",
-      "url": "https://static.suporteleiloes.com.br/depaulaonlinecombr/leiloes/480/documentos/sl-doc-480-6aecad9d6c5dc-6aecad9d6d292.pdf"
-     },
-     {
-      "rotulo": "CATALOGO 2 LOTES 31 A 63",
-      "url": "https://static.suporteleiloes.com.br/depaulaonlinecombr/leiloes/480/documentos/sl-doc-480-6b071ff24a9c1-6b071ff24f1af.pdf"
-     },
-     {
-      "rotulo": "Catalogo ilustrado",
-      "url": "https://static.suporteleiloes.com.br/depaulaonlinecombr/leiloes/480/documentos/sl-doc-480-6b0898a6b2dd4-6b0898a6b80d5.pdf"
-     }
-    ],
-    "natureza": "Judicial",
-    "retirada": "",
-    "trecho": "Modalidade: Online 1º leilão Encerramento: 01/12/2026 a partir das 11:00 2º leilão Encerramento: 10/12/2026 a partir das 11:00 3º leilão Encerramento: 15/12/2026 a partir das 11:00 NOTA: (1) não foi possível verificar o funcionamento das máquinas e utensílios, uma vez que não há energia elétrica no local, sendo os valores atribuídos mediante visualização, não havendo garantia de funcionamento nem de que as máquinas não apresentem falta de peças e equipamentos, tratando-se de bens usados, que podem apresentar marcas de uso e defeitos; NOTA: (2) os itens do estoque foram avaliados de acordo com o preço médio de mercado, podendo haver divergência no número de itens, para mais ou para menos, e alguns produtos podem estar com a data de validade vencida ou não estar mais em condições de uso; NOTA: (3) o veículo do Lote 63 será alienado no estado em que se encontra, sem garantia de funcionamento e sem documentos, sendo expedida a Carta de Arrematação pelo Juízo e a Nota de Arrematação pelo Leiloeiro, e a baixa de eventuais gravames e a nova documentação junto ao DETRAN competente serão, obrigatoriamente, de responsabilidade do arrematante, o qual deverá requerer em juízo o que for exigido pelos órgãos competentes para a transferência da propriedade, não sendo o Leiloeiro responsável pela expedição de nenhum documento do veículo. Cadastre-se Edital CATALOGO 2 LOTES 31 A 63 Catalogo ilustrado Auditório Virtual Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados Tipo do Bem Bens diversos (24) Caminhões (1) Eletrônico/Informática (1) Marcenaria (5) Móveis (2) 31 Cadeiras, Mesas, sofá, armários, vasos de planta, espelho, frigobar Localização: Rio de Janeiro / RJ Valor 1º leilão: R$ 5.430,00 Valor 2º leilão: R$ 2.715,00 Valor 3º leilão: R$ ",
-    "visita": ""
-   },
-   "meta_em": "2026-12-14T01:33:24-03:00",
-   "situacao": "veiculos"
+   "fim": "2026-12-10T11:00:00-03:00",
+   "situacao": "encerrado"
   },
   "www.depaulaonline.com.br/481": {
    "checado": "2026-12-10T23:30:54-03:00",
@@ -306,7 +266,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/493": {
-   "checado": "2026-12-15T03:30:03-03:00",
+   "checado": "2026-12-15T07:58:07-03:00",
    "fim": "2027-02-26T15:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 37424.0
@@ -390,7 +350,7 @@
    "situacao": "encerrado"
   },
   "www.edgarcarvalholeiloeiro.com.br/697": {
-   "checado": "2026-12-15T03:30:03-03:00",
+   "checado": "2026-12-15T07:58:07-03:00",
    "fim": "2026-12-18T15:00:00-03:00",
    "iniciais": {
     "2026-12-18|2": 35000.0,
@@ -1047,7 +1007,7 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/327": {
-   "checado": "2026-12-15T03:30:03-03:00",
+   "checado": "2026-12-15T07:58:07-03:00",
    "fim": "2026-12-17T12:50:00-03:00",
    "iniciais": {
     "2026-12-15|319": 122621.25
@@ -1330,7 +1290,7 @@
    "situacao": "veiculos"
   },
   "www.rymerleiloes.com.br/258": {
-   "checado": "2026-12-15T03:30:03-03:00",
+   "checado": "2026-12-15T07:58:07-03:00",
    "fim": "2026-12-16T12:00:00-03:00",
    "iniciais": {
     "2026-12-16|1": 32509.0
@@ -1682,7 +1642,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/308": {
-   "checado": "2026-12-15T03:30:03-03:00",
+   "checado": "2026-12-15T07:58:07-03:00",
    "fim": "2027-01-28T12:00:00-03:00",
    "iniciais": {
     "2027-01-25|1": 81491.0
@@ -1766,7 +1726,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/337": {
-   "checado": "2026-12-15T03:30:03-03:00",
+   "checado": "2026-12-15T07:58:07-03:00",
    "fim": "2027-02-18T12:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 9207.0
