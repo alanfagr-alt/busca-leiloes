@@ -29,7 +29,7 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/113": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/314": {
@@ -81,11 +81,11 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/469": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/470": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2026-12-15T16:00:00-03:00",
    "iniciais": {
     "2026-12-15|1": 9641.0
@@ -126,7 +126,7 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/473": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2026-12-16T14:00:00-03:00",
    "iniciais": {
     "2026-12-16|1": 11000.0
@@ -159,7 +159,7 @@
    "situacao": "veiculos"
   },
   "www.depaulaonline.com.br/474": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2026-12-15T16:10:00-03:00",
    "iniciais": {
     "2026-12-15|1": 12013.7,
@@ -198,7 +198,7 @@
    "situacao": "veiculos"
   },
   "www.depaulaonline.com.br/476": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/477": {
@@ -214,7 +214,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/480": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2026-12-15T11:00:00-03:00",
    "iniciais": {},
    "meta": {
@@ -306,7 +306,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/493": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2027-02-26T15:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 37424.0
@@ -390,7 +390,7 @@
    "situacao": "encerrado"
   },
   "www.edgarcarvalholeiloeiro.com.br/697": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2026-12-18T15:00:00-03:00",
    "iniciais": {
     "2026-12-18|2": 35000.0,
@@ -433,39 +433,39 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/10": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/100": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/101": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/103": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/107": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/111": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/123": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/13": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/131": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/134": {
@@ -473,15 +473,15 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/14": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/148": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/153": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/156": {
@@ -489,43 +489,43 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/157": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/158": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/161": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/166": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/18": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/189": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/19": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/190": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/191": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/195": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/198": {
@@ -533,11 +533,11 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/20": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/203": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/204": {
@@ -553,7 +553,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/211": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/214": {
@@ -589,7 +589,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/23": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/230": {
@@ -597,7 +597,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/232": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/241": {
@@ -625,7 +625,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/248": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/249": {
@@ -633,19 +633,19 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/27": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/31": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/34": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/5": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/656": {
@@ -657,7 +657,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/658": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/659": {
@@ -693,23 +693,23 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/84": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/85": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/86": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/87": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/93": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1011": {
@@ -729,11 +729,11 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1147": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1168": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1177": {
@@ -827,11 +827,11 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1194": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1195": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1196": {
@@ -839,7 +839,7 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1197": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1198": {
@@ -851,11 +851,11 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1200": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1201": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1202": {
@@ -943,11 +943,11 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1223": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1224": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/1225": {
@@ -990,20 +990,24 @@
    "checado": "2026-12-08T02:46:48-03:00",
    "situacao": "sem_veiculos"
   },
+  "www.portellaleiloes.com.br/282": {
+   "checado": "2026-12-15T03:30:03-03:00",
+   "situacao": "sem_veiculos"
+  },
   "www.portellaleiloes.com.br/3178": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/3179": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/3180": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/3181": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/3182": {
@@ -1026,8 +1030,24 @@
    "checado": "2026-12-10T23:30:54-03:00",
    "situacao": "sem_veiculos"
   },
+  "www.portellaleiloes.com.br/3187": {
+   "checado": "2026-12-15T03:30:03-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.portellaleiloes.com.br/3188": {
+   "checado": "2026-12-15T03:30:03-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.portellaleiloes.com.br/3189": {
+   "checado": "2026-12-15T03:30:03-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.portellaleiloes.com.br/3190": {
+   "checado": "2026-12-15T03:30:03-03:00",
+   "situacao": "sem_veiculos"
+  },
   "www.portellaleiloes.com.br/327": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2026-12-17T12:50:00-03:00",
    "iniciais": {
     "2026-12-15|319": 122621.25
@@ -1053,14 +1073,22 @@
     ],
     "natureza": "Judicial",
     "retirada": "",
-    "trecho": "Modalidade: Online 1º leilão 15/12/2026 - 12:50 2º leilão 17/12/2026 - 12:50 Cadastre-se Edital Auditório Virtual Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados 319 Veículo Mitsubishi Eclipse Cross HPE-S Sport 1.5 Localização: Veículo Mitsubishi Eclipse Cross HPE-S Sport 1.5, . Rio de Janeiro / RJ Valor 1º leilão: R$ 122.621,25 15/12/2026 - 12:50 Valor 2º leilão: R$ 122.621,25 17/12/2026 - 12:50 0 Lance Efetuar lance Mais detalhes <% alert.title %> <% alert.time %> × <% alert.message %> Visitas: 177 Precisa de ajuda? Entre em contato conosco. Portella Leilões Copyright 2023 - portellaleiloes.com.br Fale conosco Horário de Atendimento: Segunda à Quinta-feira das 09h00 às 17h00 Sexta Feira - Home Office (Atendimento por WhatsApp de 09h00 às 17h00) (21) 2533-7248 (21) 98299-4515 leiloes@portellaleiloes.com.br Av. Nilo Peçanha, nº 12 - Gr. 810, Castelo - Rio de Janeiro/RJ Mídias Sociais Leiloeiros Rodrigo Lopes Portella Fabíola Porto Portella Site seguro Este site é 100% seguro, suas compras e seus dados são protegidos por criptografia e outras camadas de segurança.",
+    "trecho": "Modalidade: Online 1º leilão 15/12/2026 - 12:50 2º leilão 17/12/2026 - 12:50 Cadastre-se Edital Auditório Virtual Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados 319 Veículo Mitsubishi Eclipse Cross HPE-S Sport 1.5 Localização: Veículo Mitsubishi Eclipse Cross HPE-S Sport 1.5, . Rio de Janeiro / RJ Valor 1º leilão: R$ 122.621,25 15/12/2026 - 12:50 Valor 2º leilão: R$ 122.621,25 17/12/2026 - 12:50 0 Lance Efetuar lance Mais detalhes <% alert.title %> <% alert.time %> × <% alert.message %> Visitas: 213 Precisa de ajuda? Entre em contato conosco. Portella Leilões Copyright 2023 - portellaleiloes.com.br Fale conosco Horário de Atendimento: Segunda à Quinta-feira das 09h00 às 17h00 Sexta Feira - Home Office (Atendimento por WhatsApp de 09h00 às 17h00) (21) 2533-7248 (21) 98299-4515 leiloes@portellaleiloes.com.br Av. Nilo Peçanha, nº 12 - Gr. 810, Castelo - Rio de Janeiro/RJ Mídias Sociais Leiloeiros Rodrigo Lopes Portella Fabíola Porto Portella Site seguro Este site é 100% seguro, suas compras e seus dados são protegidos por criptografia e outras camadas de segurança.",
     "visita": ""
    },
-   "meta_em": "2026-12-11T23:22:01-03:00",
+   "meta_em": "2026-12-15T03:30:03-03:00",
    "situacao": "veiculos"
   },
   "www.portellaleiloes.com.br/329": {
    "checado": "2026-11-02T10:13:55-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.portellaleiloes.com.br/473": {
+   "checado": "2026-12-15T03:30:03-03:00",
+   "situacao": "sem_veiculos"
+  },
+  "www.portellaleiloes.com.br/474": {
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/517": {
@@ -1079,12 +1107,16 @@
    "checado": "2026-11-02T10:13:55-03:00",
    "situacao": "sem_veiculos"
   },
+  "www.portellaleiloes.com.br/619": {
+   "checado": "2026-12-15T03:30:03-03:00",
+   "situacao": "sem_veiculos"
+  },
   "www.portellaleiloes.com.br/747": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/774": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/860": {
@@ -1112,8 +1144,8 @@
    "situacao": "sem_impressao"
   },
   "www.rodrigocostaleiloeiro.com.br/193": {
-   "checado": "2026-12-08T02:46:48-03:00",
-   "situacao": "sem_veiculos"
+   "checado": "2026-12-15T03:30:03-03:00",
+   "situacao": "sem_impressao"
   },
   "www.rodrigocostaleiloeiro.com.br/208": {
    "fim": "2026-11-30T13:03:00-03:00",
@@ -1128,7 +1160,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/257": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/259": {
@@ -1156,7 +1188,7 @@
    "situacao": "encerrado"
   },
   "www.rodrigocostaleiloeiro.com.br/266": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/267": {
@@ -1164,7 +1196,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/268": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/269": {
@@ -1196,15 +1228,15 @@
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/276": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/277": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/278": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rodrigocostaleiloeiro.com.br/279": {
@@ -1224,11 +1256,11 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/149": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/194": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/225": {
@@ -1298,10 +1330,10 @@
    "situacao": "veiculos"
   },
   "www.rymerleiloes.com.br/258": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2026-12-16T12:00:00-03:00",
    "iniciais": {
-    "2026-12-14|1": 48763.5
+    "2026-12-16|1": 32509.0
    },
    "meta": {
     "datas": [
@@ -1630,7 +1662,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/303": {
-   "checado": "2026-12-07T19:43:50-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/304": {
@@ -1650,7 +1682,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/308": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2027-01-28T12:00:00-03:00",
    "iniciais": {
     "2027-01-25|1": 81491.0
@@ -1734,7 +1766,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/337": {
-   "checado": "2026-12-14T06:40:34-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "fim": "2027-02-18T12:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 9207.0
@@ -1772,31 +1804,31 @@
    "situacao": "veiculos"
   },
   "www.rymerleiloes.com.br/37": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/38": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/4": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/40": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/44": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/54": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/58": {
-   "checado": "2026-12-08T02:46:48-03:00",
+   "checado": "2026-12-15T03:30:03-03:00",
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/62": {
