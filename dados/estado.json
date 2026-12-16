@@ -237,7 +237,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/493": {
-   "checado": "2026-12-16T16:24:25-03:00",
+   "checado": "2026-12-16T18:54:01-03:00",
    "fim": "2027-02-26T15:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 37424.0
@@ -321,7 +321,7 @@
    "situacao": "encerrado"
   },
   "www.edgarcarvalholeiloeiro.com.br/697": {
-   "checado": "2026-12-16T16:24:25-03:00",
+   "checado": "2026-12-16T18:54:01-03:00",
    "fim": "2026-12-18T15:00:00-03:00",
    "iniciais": {
     "2026-12-18|2": 35000.0,
@@ -998,7 +998,7 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/327": {
-   "checado": "2026-12-16T16:24:25-03:00",
+   "checado": "2026-12-16T18:54:01-03:00",
    "fim": "2026-12-17T12:50:00-03:00",
    "iniciais": {
     "2026-12-17|319": 122621.25
@@ -1633,7 +1633,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/308": {
-   "checado": "2026-12-16T16:24:25-03:00",
+   "checado": "2026-12-16T18:54:01-03:00",
    "fim": "2027-01-28T12:00:00-03:00",
    "iniciais": {
     "2027-01-25|1": 81491.0
@@ -1717,7 +1717,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/337": {
-   "checado": "2026-12-16T16:24:25-03:00",
+   "checado": "2026-12-16T18:54:01-03:00",
    "fim": "2027-02-18T12:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 9207.0
@@ -1753,6 +1753,10 @@
    },
    "meta_em": "2026-12-14T01:33:24-03:00",
    "situacao": "veiculos"
+  },
+  "www.rymerleiloes.com.br/341": {
+   "checado": "2026-12-16T18:54:01-03:00",
+   "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/37": {
    "checado": "2026-12-15T03:30:03-03:00",
