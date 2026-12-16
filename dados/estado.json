@@ -126,37 +126,8 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/473": {
-   "checado": "2026-12-16T06:37:08-03:00",
-   "fim": "2026-12-16T14:00:00-03:00",
-   "iniciais": {
-    "2026-12-16|1": 11000.0
-   },
-   "meta": {
-    "datas": [
-     [
-      "04/12/2026",
-      "14",
-      "00"
-     ],
-     [
-      "16/12/2026",
-      "14",
-      "00"
-     ]
-    ],
-    "docs": [
-     {
-      "rotulo": "Edital",
-      "url": "https://static.suporteleiloes.com.br/depaulaonlinecombr/leiloes/473/documentos/sl-doc-473-6af1f9b12a023-6af1f9b12a9ae.pdf"
-     }
-    ],
-    "natureza": "Judicial",
-    "retirada": "",
-    "trecho": "Modalidade: Online 1º leilão Encerramento: 04/12/2026 a partir das 14:00 2º leilão Encerramento: 16/12/2026 a partir das 14:00 ATENÇÃO: A IMAGEM DO VEÍCULO NO SITE É MERAMENTE ILUSTRATIVA, NÃO TEMOS A IMAGEM REAL DO VEÍCULO. Cadastre-se Edital Auditório Virtual Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados 1 VEÍCULO FIAT/FIORINO FURGÃO, 1.3 - ANO 2009/2010 Valor 1º leilão: R$ 22.000,00 Valor 2º leilão: R$ 11.000,00 0 Lance Efetuar lance Mais detalhes <% alert.title %> <% alert.time %> × <% alert.message %> Visitas: 11796 Precisa de ajuda? Entre em contato conosco. Receba novidades por e-mail Cadastre seu e-mail abaixo e receba gratuitamente conteúdos exclusivos e todas as novidades do site com prioridade! Inscrever-se De Paula Leilões Copyright 2026 - depaulaonline.com.br Luiz Tenorio De Paula - Matrícula Nº 19 Daniele De Lima De Paula - Matrícula Nº 131 Institucional Quem Somos Perguntas frequentes Fale Conosco Marketplace Leilões Venda Direta Imóveis Veículos Nossas Políticas e Termos Política de Privacidade Fale conosco Rua da Assembleia, n° 93 Gr.1.103/4, Centro Rio de Janeiro, RJ, Cep. 20.011-001 (21) 99954-2464 (21) 2524-0545/6 [email protected] Site seguro Este site é 100% seguro, suas compras e seus dados são protegidos por criptografia e outras camadas de segurança.",
-    "visita": ""
-   },
-   "meta_em": "2026-12-14T01:33:24-03:00",
-   "situacao": "veiculos"
+   "checado": "2026-12-16T16:24:25-03:00",
+   "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/474": {
    "checado": "2026-12-15T12:40:08-03:00",
@@ -266,7 +237,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/493": {
-   "checado": "2026-12-16T06:37:08-03:00",
+   "checado": "2026-12-16T16:24:25-03:00",
    "fim": "2027-02-26T15:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 37424.0
@@ -350,7 +321,7 @@
    "situacao": "encerrado"
   },
   "www.edgarcarvalholeiloeiro.com.br/697": {
-   "checado": "2026-12-16T06:37:08-03:00",
+   "checado": "2026-12-16T16:24:25-03:00",
    "fim": "2026-12-18T15:00:00-03:00",
    "iniciais": {
     "2026-12-18|2": 35000.0,
@@ -1027,7 +998,7 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/327": {
-   "checado": "2026-12-16T06:37:08-03:00",
+   "checado": "2026-12-16T16:24:25-03:00",
    "fim": "2026-12-17T12:50:00-03:00",
    "iniciais": {
     "2026-12-17|319": 122621.25
@@ -1662,7 +1633,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/308": {
-   "checado": "2026-12-16T06:37:08-03:00",
+   "checado": "2026-12-16T16:24:25-03:00",
    "fim": "2027-01-28T12:00:00-03:00",
    "iniciais": {
     "2027-01-25|1": 81491.0
@@ -1746,7 +1717,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/337": {
-   "checado": "2026-12-16T06:37:08-03:00",
+   "checado": "2026-12-16T16:24:25-03:00",
    "fim": "2027-02-18T12:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 9207.0
