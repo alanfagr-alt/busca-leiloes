@@ -126,7 +126,7 @@
    "situacao": "sem_impressao"
   },
   "www.depaulaonline.com.br/473": {
-   "checado": "2026-12-15T12:40:08-03:00",
+   "checado": "2026-12-16T01:15:18-03:00",
    "fim": "2026-12-16T14:00:00-03:00",
    "iniciais": {
     "2026-12-16|1": 11000.0
@@ -266,7 +266,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/493": {
-   "checado": "2026-12-15T12:40:08-03:00",
+   "checado": "2026-12-16T01:15:18-03:00",
    "fim": "2027-02-26T15:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 37424.0
@@ -350,7 +350,7 @@
    "situacao": "encerrado"
   },
   "www.edgarcarvalholeiloeiro.com.br/697": {
-   "checado": "2026-12-15T12:40:08-03:00",
+   "checado": "2026-12-16T01:15:18-03:00",
    "fim": "2026-12-18T15:00:00-03:00",
    "iniciais": {
     "2026-12-18|2": 35000.0,
@@ -621,7 +621,7 @@
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/659": {
-   "checado": "2026-12-08T18:17:40-03:00",
+   "checado": "2026-12-16T01:15:18-03:00",
    "situacao": "sem_veiculos"
   },
   "www.leiloesja.com.br/660": {
@@ -1027,10 +1027,10 @@
    "situacao": "sem_veiculos"
   },
   "www.portellaleiloes.com.br/327": {
-   "checado": "2026-12-15T12:40:08-03:00",
+   "checado": "2026-12-16T01:15:18-03:00",
    "fim": "2026-12-17T12:50:00-03:00",
    "iniciais": {
-    "2026-12-15|319": 122621.25
+    "2026-12-17|319": 122621.25
    },
    "meta": {
     "datas": [
@@ -1310,7 +1310,7 @@
    "situacao": "veiculos"
   },
   "www.rymerleiloes.com.br/258": {
-   "checado": "2026-12-15T12:40:08-03:00",
+   "checado": "2026-12-16T01:15:18-03:00",
    "fim": "2026-12-16T12:00:00-03:00",
    "iniciais": {
     "2026-12-16|1": 32509.0
@@ -1662,7 +1662,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/308": {
-   "checado": "2026-12-15T12:40:08-03:00",
+   "checado": "2026-12-16T01:15:18-03:00",
    "fim": "2027-01-28T12:00:00-03:00",
    "iniciais": {
     "2027-01-25|1": 81491.0
@@ -1696,7 +1696,7 @@
     "trecho": "Modalidade: Online Ir para Lote? Ir Este leilão está em pregão! Acesse o auditório virtual Auditório Virtual Acompanhe em tempo real Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados Auditório Virtual Acompanhe em tempo real 1 BMW 320I 3B11 2012/2013 Modelo: BMW 320I 3B11 Cor: Azul Placa: KYZ6523 Combustível: Gasolina Trata-se de um veículo automotor, BMW 320I 3B11, ano 2012/2013. Localização do bem: Estrada dos Bandeirantes, nº 15501, Bl 3, Aptº 302, Rio de Janeiro – RJ. Processo: Vara: 2ª VARA CÍVEL REGIONAL DE MADUREIRA Autor: THANAN MAIA RODRIGUES DE OLIVEIRA Primeiro Leilão: 25/01/2027 12h00 Lance inicial: R$ 81.491,00 Segundo Leilão: 28/01/2027 12h00 Lance inicial: R$ 40.745,50 Economize até - 50% 0 Lances Mais detalhes 1 <% alert.title %> <% alert.time %> × <% alert.message %> Receba novidades por E-mail Inscrever Rymer Leilões Fale Conosco Atendimento - Segunda à Sexta (horário comercial) (21) 3900-4757 (21) 98796-9822 [email protected] [email protected] Av. Erasmo Braga, 227 - Sala 1004 - Centro – CEP 20020-000 - RJ Política de Privacidade Política de Segurança © 2023 Todos os direitos reservados. Leilões Agenda Dúvidas Frequentes Leiloeiro devidamente matriculado para atuar nos estados do Rio de Janeiro e São Paulo.",
     "visita": ""
    },
-   "meta_em": "2026-12-12T22:04:34-03:00",
+   "meta_em": "2026-12-16T01:15:18-03:00",
    "situacao": "veiculos"
   },
   "www.rymerleiloes.com.br/309": {
@@ -1746,7 +1746,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/337": {
-   "checado": "2026-12-15T12:40:08-03:00",
+   "checado": "2026-12-16T01:15:18-03:00",
    "fim": "2027-02-18T12:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 9207.0
