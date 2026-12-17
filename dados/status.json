@@ -1,5 +1,5 @@
 {
- "com_fipe": 6,
+ "com_fipe": 5,
  "consultas_fipe": 0,
  "fipe_limitada": false,
  "fontes": [
@@ -37,11 +37,11 @@
    "avisos": [],
    "dominio": "www.portellaleiloes.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 1,
-   "lotes": 1,
+   "leiloes_com_veiculos": 0,
+   "lotes": 0,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 1
+   "paginas_lidas": 0
   },
   {
    "avisos": [],
@@ -61,7 +61,7 @@
    "lotes": 2,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 5
+   "paginas_lidas": 2
   },
   {
    "avisos": [],
@@ -74,12 +74,12 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-17T12:43:53-03:00",
+ "gerado_em": "2026-12-17T15:36:53-03:00",
  "ok": false,
- "pedidos_aos_sites": 18,
+ "pedidos_aos_sites": 11,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia"
  ],
- "total_leiloes": 5,
- "total_lotes": 6
+ "total_leiloes": 4,
+ "total_lotes": 5
 }
