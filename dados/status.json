@@ -24,16 +24,14 @@
    "paginas_lidas": 1
   },
   {
-   "avisos": [
-    "leilão 487: sem página de impressão (revejo em 7 dias)"
-   ],
+   "avisos": [],
    "dominio": "www.depaulaonline.com.br",
    "erro": "",
    "leiloes_com_veiculos": 1,
    "lotes": 1,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
@@ -43,7 +41,7 @@
    "lotes": 1,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 7
+   "paginas_lidas": 1
   },
   {
    "avisos": [],
@@ -63,7 +61,7 @@
    "lotes": 2,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 10
+   "paginas_lidas": 5
   },
   {
    "avisos": [],
@@ -73,12 +71,12 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 4
+   "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-16T22:54:13-03:00",
+ "gerado_em": "2026-12-17T12:43:53-03:00",
  "ok": false,
- "pedidos_aos_sites": 32,
+ "pedidos_aos_sites": 18,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia"
  ],
