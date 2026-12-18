@@ -1,5 +1,5 @@
 {
- "com_fipe": 6,
+ "com_fipe": 4,
  "consultas_fipe": 0,
  "fipe_limitada": false,
  "fontes": [
@@ -17,8 +17,8 @@
    "avisos": [],
    "dominio": "www.edgarcarvalholeiloeiro.com.br",
    "erro": "",
-   "leiloes_com_veiculos": 1,
-   "lotes": 2,
+   "leiloes_com_veiculos": 0,
+   "lotes": 0,
    "nome": "Edgar de Carvalho Leiloeiro",
    "ok": true,
    "paginas_lidas": 1
@@ -74,12 +74,12 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-18T15:20:49-03:00",
+ "gerado_em": "2026-12-18T18:17:58-03:00",
  "ok": false,
  "pedidos_aos_sites": 12,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia"
  ],
- "total_leiloes": 5,
- "total_lotes": 6
+ "total_leiloes": 4,
+ "total_lotes": 4
 }

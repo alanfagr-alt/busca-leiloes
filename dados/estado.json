@@ -237,7 +237,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/493": {
-   "checado": "2026-12-18T15:20:49-03:00",
+   "checado": "2026-12-18T18:17:58-03:00",
    "fim": "2027-02-26T15:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 37424.0
@@ -273,7 +273,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/496": {
-   "checado": "2026-12-18T15:20:49-03:00",
+   "checado": "2026-12-18T18:17:58-03:00",
    "fim": "2027-02-25T14:30:00-03:00",
    "iniciais": {
     "2027-02-18|1": 23500.0
@@ -357,43 +357,8 @@
    "situacao": "encerrado"
   },
   "www.edgarcarvalholeiloeiro.com.br/697": {
-   "checado": "2026-12-18T15:20:49-03:00",
    "fim": "2026-12-18T15:00:00-03:00",
-   "iniciais": {
-    "2026-12-18|2": 35000.0,
-    "2026-12-18|9": 64000.0
-   },
-   "meta": {
-    "datas": [
-     [
-      "03/12/2026",
-      "15",
-      "00"
-     ],
-     [
-      "11/12/2026",
-      "15",
-      "00"
-     ],
-     [
-      "11/12/2026",
-      "15",
-      "30"
-     ],
-     [
-      "18/12/2026",
-      "15",
-      "00"
-     ]
-    ],
-    "docs": [],
-    "natureza": "",
-    "retirada": "",
-    "trecho": "Modalidade: Online 1º leilão Abertura: 03/12/2026 a partir das 15:00 Encerramento: 11/12/2026 a partir das 15:00 2º leilão Abertura: 11/12/2026 a partir das 15:30 Encerramento: 18/12/2026 a partir das 15:00 Auditório Virtual Acompanhe em tempo real Imprimir Forma de exibição: Ordenar por: Número de Lote Maior Valor Menor Valor Mais Visitados Tipo do Bem Caminhões (3) Reboque (6) Marca/Montadora Outros (1) M.Benz (1) SCANIA (1) SR (6) Modelo Outros (1) 1938 S (1) NOMA SR2E17T1 CL (2) NOMA SR2E17T2 CL (2) R124 GA4X2NZ 400 (1) RANDON SR TQ (2) Ano Outros (1) 2002 (2) 2003 (1) 2004 (4) 2005 (1) UF Outros (1) MG (2) PR (5) RJ (1) Cidade Outros (1) ESTRELA DALVA (2) MARINGA (5) SAQUAREMA (1) LOTE 1 SR/RANDON SR TQ SR/RANDON SR TQ | Placa: JZY6937/PR | 2004/2004 | Chassi: 9ADV094244M204293 | Renavam: 00831438088 | Cor: BRANCA | Combustível: 0 Localização: MARINGA / PR Valor inicial: R$ 8.500,00 0 Lance Efetuar lance Mais detalhes LOTE 2 CAMINHÃO - SCANIA/R124 GA4X2NZ 400 SCANIA/R124 GA4X2NZ 400 | Placa: ARA2A70/PR | 2005/2005 | Chassi: 9BSR4X2A053565907 | Renavam: 00853806586 | Cor: VERMELHA | Combustível: DIESEL Localização: MARINGA / PR Valor inicial: R$ 35.000,00 1 Lance LACRAIA São Gonçalo-RJ R$ 35.000,00 Lance Atual Efetuar lance Mais detalhes LOTE 3 SR/RANDON SR TQ SR/RANDON SR TQ | Placa: JZY6757/PR | 2004/2004 | Chassi: 9ADV077244M204296 | Renavam: 00831435453 | Cor: BRANCA | Combustível: 0 Localização: MARINGA / PR Valor inicial: R$ 13.600,00 0 Lance Efetuar lance Mais detalhes LOTE 4 CAMINHÃO TRATOR - M.BENZ/1938 S M.BENZ/1938 S | Placa: AKX6244/RJ | 2003/2003 | Chassi: 9BM6931943B335597 | Renavam: 00804685754 | Cor: BRANCA | Combustível: DIESEL Localização: SAQUAREMA / RJ Valor inicial: R$ 44.000,00 0 Lance Efetuar lance Mais detalhes LOTE 5 Semirreboque (tanque) - ",
-    "visita": ""
-   },
-   "meta_em": "2026-12-17T12:43:53-03:00",
-   "situacao": "veiculos"
+   "situacao": "encerrado"
   },
   "www.edgarcarvalholeiloeiro.com.br/702": {
    "checado": "2026-12-09T20:59:42-03:00",
@@ -1673,7 +1638,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/308": {
-   "checado": "2026-12-18T15:20:49-03:00",
+   "checado": "2026-12-18T18:17:58-03:00",
    "fim": "2027-01-28T12:00:00-03:00",
    "iniciais": {
     "2027-01-25|1": 81491.0
@@ -1757,7 +1722,7 @@
    "situacao": "sem_veiculos"
   },
   "www.rymerleiloes.com.br/337": {
-   "checado": "2026-12-18T15:20:49-03:00",
+   "checado": "2026-12-18T18:17:58-03:00",
    "fim": "2027-02-18T12:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 9207.0
