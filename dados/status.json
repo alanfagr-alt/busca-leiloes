@@ -16,11 +16,11 @@
   {
    "avisos": [],
    "dominio": "www.edgarcarvalholeiloeiro.com.br",
-   "erro": "",
+   "erro": "a lista de leilões veio vazia",
    "leiloes_com_veiculos": 0,
    "lotes": 0,
    "nome": "Edgar de Carvalho Leiloeiro",
-   "ok": true,
+   "ok": false,
    "paginas_lidas": 0
   },
   {
@@ -31,7 +31,7 @@
    "lotes": 2,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 4
   },
   {
    "avisos": [],
@@ -74,11 +74,12 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-18T21:52:17-03:00",
+ "gerado_em": "2026-12-19T11:56:17-03:00",
  "ok": false,
- "pedidos_aos_sites": 11,
+ "pedidos_aos_sites": 14,
  "problemas": [
-  "Consórcio Rio Parking Carioca: a lista de leilões veio vazia"
+  "Consórcio Rio Parking Carioca: a lista de leilões veio vazia",
+  "Edgar de Carvalho Leiloeiro: a lista de leilões veio vazia"
  ],
  "total_leiloes": 4,
  "total_lotes": 4
