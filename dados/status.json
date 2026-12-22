@@ -31,7 +31,7 @@
    "lotes": 2,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 3
   },
   {
    "avisos": [],
@@ -41,7 +41,7 @@
    "lotes": 0,
    "nome": "Portella Leilões",
    "ok": true,
-   "paginas_lidas": 0
+   "paginas_lidas": 20
   },
   {
    "avisos": [],
@@ -51,7 +51,7 @@
    "lotes": 0,
    "nome": "Rodrigo Costa Leiloeiro",
    "ok": true,
-   "paginas_lidas": 0
+   "paginas_lidas": 3
   },
   {
    "avisos": [],
@@ -61,7 +61,7 @@
    "lotes": 2,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 12
   },
   {
    "avisos": [],
@@ -71,12 +71,12 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 0
+   "paginas_lidas": 37
   }
  ],
- "gerado_em": "2026-12-21T23:50:53-03:00",
+ "gerado_em": "2026-12-22T13:37:43-03:00",
  "ok": false,
- "pedidos_aos_sites": 11,
+ "pedidos_aos_sites": 83,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia",
   "Edgar de Carvalho Leiloeiro: a lista de leilões veio vazia"
