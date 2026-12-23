@@ -71,12 +71,12 @@
    "lotes": 0,
    "nome": "Leilões Já",
    "ok": true,
-   "paginas_lidas": 1
+   "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-23T13:28:13-03:00",
+ "gerado_em": "2026-12-23T16:41:06-03:00",
  "ok": false,
- "pedidos_aos_sites": 12,
+ "pedidos_aos_sites": 13,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia",
   "Edgar de Carvalho Leiloeiro: a lista de leilões veio vazia"
