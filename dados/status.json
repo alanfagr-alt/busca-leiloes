@@ -31,7 +31,7 @@
    "lotes": 2,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 4
+   "paginas_lidas": 2
   },
   {
    "avisos": [],
@@ -74,9 +74,9 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-26T12:37:42-03:00",
+ "gerado_em": "2026-12-26T15:18:25-03:00",
  "ok": false,
- "pedidos_aos_sites": 13,
+ "pedidos_aos_sites": 11,
  "problemas": [
   "Consórcio Rio Parking Carioca: a lista de leilões veio vazia",
   "Edgar de Carvalho Leiloeiro: a lista de leilões veio vazia"
