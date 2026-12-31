@@ -61,7 +61,7 @@
    "lotes": 2,
    "nome": "Rymer Leilões",
    "ok": true,
-   "paginas_lidas": 3
+   "paginas_lidas": 2
   },
   {
    "avisos": [],
@@ -74,9 +74,9 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2026-12-30T19:56:16-03:00",
+ "gerado_em": "2026-12-30T22:54:18-03:00",
  "ok": false,
- "pedidos_aos_sites": 12,
+ "pedidos_aos_sites": 11,
  "problemas": [
   "Edgar de Carvalho Leiloeiro: a lista de leilões veio vazia"
  ],
