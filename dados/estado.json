@@ -241,11 +241,11 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/492": {
-   "checado": "2026-12-26T12:37:42-03:00",
+   "checado": "2027-01-02T13:08:00-03:00",
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/493": {
-   "checado": "2027-01-01T23:10:43-03:00",
+   "checado": "2027-01-02T13:08:00-03:00",
    "fim": "2027-02-26T15:00:00-03:00",
    "iniciais": {
     "2027-02-15|1": 37424.0
@@ -273,7 +273,7 @@
    "situacao": "veiculos"
   },
   "www.depaulaonline.com.br/494": {
-   "checado": "2026-12-26T12:37:42-03:00",
+   "checado": "2027-01-02T13:08:00-03:00",
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/495": {
@@ -281,7 +281,7 @@
    "situacao": "sem_veiculos"
   },
   "www.depaulaonline.com.br/496": {
-   "checado": "2027-01-01T23:10:43-03:00",
+   "checado": "2027-01-02T13:08:00-03:00",
    "fim": "2027-02-25T14:30:00-03:00",
    "iniciais": {
     "2027-02-18|1": 23500.0

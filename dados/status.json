@@ -1,5 +1,5 @@
 {
- "com_fipe": 4,
+ "com_fipe": 2,
  "consultas_fipe": 0,
  "fipe_limitada": false,
  "fontes": [
@@ -31,7 +31,7 @@
    "lotes": 2,
    "nome": "De Paula Leilões",
    "ok": true,
-   "paginas_lidas": 2
+   "paginas_lidas": 4
   },
   {
    "avisos": [],
@@ -56,12 +56,12 @@
   {
    "avisos": [],
    "dominio": "www.rymerleiloes.com.br",
-   "erro": "",
-   "leiloes_com_veiculos": 2,
-   "lotes": 2,
+   "erro": "não abriu a lista de leilões (522 Server Error: <none> for url: https://www.rymerleiloes.com.br/leiloes)",
+   "leiloes_com_veiculos": 0,
+   "lotes": 0,
    "nome": "Rymer Leilões",
-   "ok": true,
-   "paginas_lidas": 2
+   "ok": false,
+   "paginas_lidas": 0
   },
   {
    "avisos": [],
@@ -74,12 +74,13 @@
    "paginas_lidas": 0
   }
  ],
- "gerado_em": "2027-01-01T23:10:43-03:00",
+ "gerado_em": "2027-01-02T13:08:00-03:00",
  "ok": false,
  "pedidos_aos_sites": 11,
  "problemas": [
-  "Edgar de Carvalho Leiloeiro: a lista de leilões veio vazia"
+  "Edgar de Carvalho Leiloeiro: a lista de leilões veio vazia",
+  "Rymer Leilões: não abriu a lista de leilões (522 Server Error: <none> for url: https://www.rymerleiloes.com.br/leiloes)"
  ],
- "total_leiloes": 4,
- "total_lotes": 4
+ "total_leiloes": 2,
+ "total_lotes": 2
 }
